@@ -25,7 +25,7 @@
   <img src="https://skillicons.dev/icons?i=python,ts,react,vite,astro,mysql,git,github" />
 </p>
 
-### 📈 Activity Graph
+### 🔥 GitHub Streak
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IMaLLinn&theme=tokyo-night&hide_border=true&area=true&bg_color=00000000" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IMaLLinn&theme=tokyonight" width="100%" />
 </div>
