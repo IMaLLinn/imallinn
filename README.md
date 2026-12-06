@@ -27,5 +27,5 @@
 
 ### 🔥 GitHub Streak
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IMaLLinn&theme=tokyonight" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IMaLLinn&theme=radical" width="100%" />
 </div>
