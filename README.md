@@ -8,8 +8,8 @@
 
 <br />
 
-[![Blog](https://img.shields.io/badge/Blog-Read%20My%20Posts-2ea44f?style=for-the-badge&logo=hashnode&logoColor=white)](https://imallinn.github.io/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-0969da?style=for-the-badge&logo=gmail&logoColor=white)](mailto:liwanlin0525@gmail.com)
+[![Blog](https://img.shields.io/badge/Blog-Read%20My%20Posts-FF69B4?style=for-the-badge&logo=hashnode&logoColor=white)](https://imallinn.github.io/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-89CFF0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:liwanlin0525@gmail.com)
 
 </div>
 
