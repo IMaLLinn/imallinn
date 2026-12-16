@@ -3,7 +3,7 @@
 <h1>Hi, I'm linn. 👋</h1>
 
 <a href="https://github.com/IMaLLinn">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Data+Science+%40+Ocean+University+of+China;Building+Reliable+LLM+Evaluation+Systems;Python+%7C+AI+Engineering+%7C+Benchmarking" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Data+Science+Undergraduate;Building+Reliable+LLM+Evaluation+Systems;Python+%7C+AI+Engineering+%7C+Benchmarking" alt="Typing SVG" />
 </a>
 
 <br />
@@ -16,8 +16,8 @@
 ---
 
 ### 💡 About Me
-- 🎓 Majoring in **Data Science** at **Ocean University of China**
-- 🔬 Working on [**LLM-Eval-Lab**](https://github.com/IMaLLinn/LLM-Eval-Lab): 大模型选型、版本回归评测、评分可靠性与调用成本分析
+- 🎓 **Data Science** undergraduate, Class of 2028
+- 🔬 Working on [**LLM-Eval-Lab**](https://github.com/IMaLLinn/LLM-Eval-Lab): model selection, version regression, grading reliability, and cost analysis
 - 🌱 Passionate about turning messy evaluation metrics into reproducible engineering pipelines
 
 ### 🛠️ Skills & Tools
