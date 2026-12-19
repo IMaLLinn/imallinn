@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64" fill="none">
+  <rect x="0.5" y="0.5" width="839" height="63" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="22" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A">sierra-research/tau2-bench</text>
+  <rect x="244" y="14" width="111" height="20" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="299.5" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569">PR #899, #901</text>
+  <text x="22" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748B">Fix empty-result and infrastructure-failure handling in agent metrics</text>
+  <rect x="748" y="20" width="70" height="24" rx="12" fill="#60A5FA" fill-opacity="0.14" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="764" cy="32" r="3" fill="#3B82F6"/>
+  <text x="774" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#2563EB">Open</text>
+</svg>
