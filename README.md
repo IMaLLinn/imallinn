@@ -1,12 +1,11 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Hi, I'm linn." src="./assets/header-light.svg" width="100%">
-</picture>
-
 <div align="center">
 
-[![Blog](https://img.shields.io/badge/Blog-imallinn.github.io-F472B6?style=for-the-badge&logo=astro&logoColor=white)](https://imallinn.github.io/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-60A5FA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:liwanlin0525@gmail.com)
+# Hi, I'm linn.
+
+Data Science undergraduate building reliable LLM evaluation systems.
+
+[![Blog](https://img.shields.io/badge/Blog-F472B6?style=flat&logo=astro&logoColor=white)](https://imallinn.github.io/)
+[![Email](https://img.shields.io/badge/Email-60A5FA?style=flat&logo=gmail&logoColor=white)](mailto:liwanlin0525@gmail.com)
 
 </div>
 
@@ -34,7 +33,25 @@
 
 | Repository | Type | Status | Summary |
 | :--- | :--- | :---: | :--- |
-| [santoshsibyala/streamtrust](https://github.com/santoshsibyala/streamtrust) | PR `#28` | ![Merged](https://img.shields.io/badge/Merged-F59E0B?style=flat-square) | Multi-citation persistence test for RAGFlow citation binding |
+| [santoshsibyala/streamtrust](https://github.com/santoshsibyala/streamtrust) | PR `#28` | ![Merged](https://img.shields.io/badge/Merged-F472B6?style=flat-square) | Multi-citation persistence test for RAGFlow citation binding |
 | [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) | PR `#899`, `#901` | ![Open](https://img.shields.io/badge/Open-60A5FA?style=flat-square) | Fix empty-result and infrastructure-failure handling in agent metrics |
 | [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | PR `#3265` | ![Open](https://img.shields.io/badge/Open-60A5FA?style=flat-square) | Reject non-binary judgments in ContextRecall and ContextPrecision |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Discussion | ![Answered](https://img.shields.io/badge/Answered-F472B6?style=flat-square) | Citation handling on regenerated answers |
+
+## GitHub Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=IMaLLinn&bg_color=0d1117&color=e6edf3&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=30363d&radius=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=IMaLLinn&bg_color=ffffff&color=334155&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=e2e8f0&radius=12" />
+    <img alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=IMaLLinn&bg_color=ffffff&color=334155&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=e2e8f0&radius=12" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IMaLLinn/IMaLLinn/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IMaLLinn/IMaLLinn/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/IMaLLinn/IMaLLinn/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</p>
