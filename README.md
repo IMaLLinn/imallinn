@@ -1,18 +1,9 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Hi, I'm linn." src="./assets/header-light.svg" width="100%">
+</picture>
 
-# Hi, I'm linn.
-
-Data Science undergraduate building reliable LLM evaluation systems.
-
-[![Blog](https://img.shields.io/badge/Blog-imallinn.github.io-F472B6?style=for-the-badge&logo=astro&logoColor=white)](https://imallinn.github.io/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-60A5FA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:liwanlin0525@gmail.com)
-
-</div>
-
-## About
-
-- **Data Science** undergraduate, Class of 2028
-- Building reproducible LLM evaluation pipelines focused on **model selection**, **version regression**, **grading reliability**, and **inference cost**
+<br />
 
 ## Projects
 
@@ -29,11 +20,28 @@ Data Science undergraduate building reliable LLM evaluation systems.
   </tr>
 </table>
 
+<!-- Optional: add your real LLM-Eval-Lab result chart here once exported -->
+<!-- <img src="./assets/eval-summary.png" alt="LLM-Eval-Lab Benchmark Summary" width="100%"> -->
+
 ## Open Source Contributions
 
-| Repository | Type | Status | Summary |
-| :--- | :--- | :---: | :--- |
-| [santoshsibyala/streamtrust](https://github.com/santoshsibyala/streamtrust) | PR `#28` | ![Merged](https://img.shields.io/badge/Merged-F59E0B?style=flat-square) | Multi-citation persistence test for RAGFlow citation binding |
-| [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) | PR `#899`, `#901` | ![Open](https://img.shields.io/badge/Open-60A5FA?style=flat-square) | Fix empty-result and infrastructure-failure handling in agent metrics |
-| [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | PR `#3265` | ![Open](https://img.shields.io/badge/Open-60A5FA?style=flat-square) | Reject non-binary judgments in ContextRecall and ContextPrecision |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Discussion | ![Answered](https://img.shields.io/badge/Answered-F472B6?style=flat-square) | Citation handling on regenerated answers |
+<a href="https://github.com/sierra-research/tau2-bench/pulls?q=author%3AIMaLLinn">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-tau2-bench-dark.svg">
+    <img alt="sierra-research/tau2-bench PR #899, #901" src="./assets/oss-tau2-bench-light.svg" width="100%">
+  </picture>
+</a>
+
+<a href="https://github.com/vibrantlabsai/ragas/pull/3265">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-ragas-dark.svg">
+    <img alt="vibrantlabsai/ragas PR #3265" src="./assets/oss-ragas-light.svg" width="100%">
+  </picture>
+</a>
+
+<a href="https://github.com/infiniflow/ragflow/discussions">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-ragflow-dark.svg">
+    <img alt="infiniflow/ragflow Discussion" src="./assets/oss-ragflow-light.svg" width="100%">
+  </picture>
+</a>
