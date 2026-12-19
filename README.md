@@ -34,21 +34,21 @@ Data Science undergraduate building reliable LLM evaluation systems.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/santoshsibyala/streamtrust/pull/28">santoshsibyala/streamtrust</a></strong> ![Merged](https://img.shields.io/badge/Merged-F472B6?style=flat-square)<br /><br />
+      <strong><a href="https://github.com/santoshsibyala/streamtrust/pull/28">santoshsibyala/streamtrust</a></strong> <img alt="Merged" src="https://img.shields.io/badge/Merged-F472B6?style=flat-square" /><br /><br />
       PR #28 · Multi-citation persistence test for RAGFlow citation binding
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/sierra-research/tau2-bench">sierra-research/tau2-bench</a></strong> ![Open](https://img.shields.io/badge/Open-60A5FA?style=flat-square)<br /><br />
+      <strong><a href="https://github.com/sierra-research/tau2-bench">sierra-research/tau2-bench</a></strong> <img alt="Open" src="https://img.shields.io/badge/Open-60A5FA?style=flat-square" /><br /><br />
       PR #899, #901 · Fix empty-result and infrastructure-failure handling in agent metrics
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/vibrantlabsai/ragas/pull/3265">vibrantlabsai/ragas</a></strong> ![Open](https://img.shields.io/badge/Open-60A5FA?style=flat-square)<br /><br />
+      <strong><a href="https://github.com/vibrantlabsai/ragas/pull/3265">vibrantlabsai/ragas</a></strong> <img alt="Open" src="https://img.shields.io/badge/Open-60A5FA?style=flat-square" /><br /><br />
       PR #3265 · Reject non-binary judgments in ContextRecall and ContextPrecision
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/infiniflow/ragflow/discussions/23763">infiniflow/ragflow</a></strong> ![Answered](https://img.shields.io/badge/Answered-F472B6?style=flat-square)<br /><br />
+      <strong><a href="https://github.com/infiniflow/ragflow/discussions/23763">infiniflow/ragflow</a></strong> <img alt="Answered" src="https://img.shields.io/badge/Answered-F472B6?style=flat-square" /><br /><br />
       Discussion · Citation handling on regenerated answers
     </td>
   </tr>
