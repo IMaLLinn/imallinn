@@ -42,9 +42,9 @@ Data Science undergraduate building reliable LLM evaluation systems.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=IMaLLinn&bg_color=0d1117&color=e6edf3&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=30363d&radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=IMaLLinn&bg_color=ffffff&color=334155&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=e2e8f0&radius=12" />
-    <img alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=IMaLLinn&bg_color=ffffff&color=334155&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=e2e8f0&radius=12" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitshine.com/graph?username=IMaLLinn&bg_color=0d1117&color=e6edf3&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=30363d&radius=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gitshine.com/graph?username=IMaLLinn&bg_color=ffffff&color=334155&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=e2e8f0&radius=12" />
+    <img alt="Contribution Activity Graph" src="https://gitshine.com/graph?username=IMaLLinn&bg_color=ffffff&color=334155&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=e2e8f0&radius=12" width="100%" />
   </picture>
 </p>
 
