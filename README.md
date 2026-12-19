@@ -31,36 +31,22 @@ Data Science undergraduate building reliable LLM evaluation systems.
 
 ## Open Source Contributions
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/santoshsibyala/streamtrust/pull/28">santoshsibyala/streamtrust</a></strong> <img alt="Merged" src="https://img.shields.io/badge/Merged-F472B6?style=flat-square" /><br /><br />
-      PR #28 · Multi-citation persistence test for RAGFlow citation binding
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/sierra-research/tau2-bench">sierra-research/tau2-bench</a></strong> <img alt="Open" src="https://img.shields.io/badge/Open-60A5FA?style=flat-square" /><br /><br />
-      PR #899, #901 · Fix empty-result and infrastructure-failure handling in agent metrics
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/vibrantlabsai/ragas/pull/3265">vibrantlabsai/ragas</a></strong> <img alt="Open" src="https://img.shields.io/badge/Open-60A5FA?style=flat-square" /><br /><br />
-      PR #3265 · Reject non-binary judgments in ContextRecall and ContextPrecision
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/infiniflow/ragflow/discussions/23763">infiniflow/ragflow</a></strong> <img alt="Answered" src="https://img.shields.io/badge/Answered-F472B6?style=flat-square" /><br /><br />
-      Discussion · Citation handling on regenerated answers
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/santoshsibyala/streamtrust/pull/28"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/oss-streamtrust-dark.svg"><img alt="santoshsibyala/streamtrust PR #28 Merged" src="./assets/oss-streamtrust-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/sierra-research/tau2-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/oss-tau2-bench-dark.svg"><img alt="sierra-research/tau2-bench PR #899 #901 Open" src="./assets/oss-tau2-bench-light.svg" width="49%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/vibrantlabsai/ragas/pull/3265"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/oss-ragas-dark.svg"><img alt="vibrantlabsai/ragas PR #3265 Open" src="./assets/oss-ragas-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/infiniflow/ragflow/discussions/23763"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/oss-ragflow-dark.svg"><img alt="infiniflow/ragflow Discussion Answered" src="./assets/oss-ragflow-light.svg" width="49%"></picture></a>
+</p>
 
 ## GitHub Activity
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitshine.com/graph?username=IMaLLinn&bg_color=0d1117&color=e6edf3&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=30363d&radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://gitshine.com/graph?username=IMaLLinn&bg_color=ffffff&color=334155&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=e2e8f0&radius=12" />
-    <img alt="Contribution Activity Graph" src="https://gitshine.com/graph?username=IMaLLinn&bg_color=ffffff&color=334155&line=60a5fa&point=f472b6&area=true&area_color=f472b6&hide_border=false&border_color=e2e8f0&radius=12" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitshine.com/graph?username=IMaLLinn&bg_color=0d1117&color=e6edf3&line=60a5fa&point=f472b6&area=true&area_color=60a5fa&hide_border=false&border_color=30363d&radius=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gitshine.com/graph?username=IMaLLinn&bg_color=ffffff&color=334155&line=60a5fa&point=f472b6&area=true&area_color=60a5fa&hide_border=false&border_color=e2e8f0&radius=12" />
+    <img alt="Contribution Activity Graph" src="https://gitshine.com/graph?username=IMaLLinn&bg_color=ffffff&color=334155&line=60a5fa&point=f472b6&area=true&area_color=60a5fa&hide_border=false&border_color=e2e8f0&radius=12" width="100%" />
   </picture>
 </p>
 
