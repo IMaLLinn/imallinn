@@ -31,12 +31,28 @@ Data Science undergraduate building reliable LLM evaluation systems.
 
 ## Open Source Contributions
 
-| Repository | Type | Status | Summary |
-| :--- | :--- | :---: | :--- |
-| [santoshsibyala/streamtrust](https://github.com/santoshsibyala/streamtrust) | PR `#28` | ![Merged](https://img.shields.io/badge/Merged-F472B6?style=flat-square) | Multi-citation persistence test for RAGFlow citation binding |
-| [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) | PR `#899`, `#901` | ![Open](https://img.shields.io/badge/Open-60A5FA?style=flat-square) | Fix empty-result and infrastructure-failure handling in agent metrics |
-| [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | PR `#3265` | ![Open](https://img.shields.io/badge/Open-60A5FA?style=flat-square) | Reject non-binary judgments in ContextRecall and ContextPrecision |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Discussion | ![Answered](https://img.shields.io/badge/Answered-F472B6?style=flat-square) | Citation handling on regenerated answers |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/santoshsibyala/streamtrust/pull/28">santoshsibyala/streamtrust</a></strong> ![Merged](https://img.shields.io/badge/Merged-F472B6?style=flat-square)<br /><br />
+      PR #28 · Multi-citation persistence test for RAGFlow citation binding
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/sierra-research/tau2-bench">sierra-research/tau2-bench</a></strong> ![Open](https://img.shields.io/badge/Open-60A5FA?style=flat-square)<br /><br />
+      PR #899, #901 · Fix empty-result and infrastructure-failure handling in agent metrics
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/vibrantlabsai/ragas/pull/3265">vibrantlabsai/ragas</a></strong> ![Open](https://img.shields.io/badge/Open-60A5FA?style=flat-square)<br /><br />
+      PR #3265 · Reject non-binary judgments in ContextRecall and ContextPrecision
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/infiniflow/ragflow/discussions/23763">infiniflow/ragflow</a></strong> ![Answered](https://img.shields.io/badge/Answered-F472B6?style=flat-square)<br /><br />
+      Discussion · Citation handling on regenerated answers
+    </td>
+  </tr>
+</table>
 
 ## GitHub Activity
 
