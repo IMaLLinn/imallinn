@@ -4,8 +4,8 @@
 
 Data Science undergraduate · LLM Evaluation & Reliability
 
-[![Blog](https://img.shields.io/badge/Blog-F9A8D4?style=flat)](https://imallinn.github.io/)
-[![Email](https://img.shields.io/badge/Email-93C5FD?style=flat)](mailto:liwanlin0525@gmail.com)
+[![Blog](https://img.shields.io/badge/Blog-imallinn.github.io-F472B6?style=for-the-badge&logo=astro&logoColor=white)](https://imallinn.github.io/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-60A5FA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:liwanlin0525@gmail.com)
 
 </div>
 
