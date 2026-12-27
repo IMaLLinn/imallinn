@@ -1,22 +1,18 @@
 <div align="center">
 
-# Hi, I'm Linn.
+# Hi, I'm linn.
 
-[![Blog](https://img.shields.io/badge/Blog-imallinn.github.io-F472B6?style=flat&logo=astro&logoColor=white)](https://imallinn.github.io/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-60A5FA?style=flat&logo=gmail&logoColor=white)](mailto:liwanlin0525@gmail.com)
+<p>
+  <a href="https://imallinn.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-blog-dark.svg"><img alt="Blog imallinn.github.io" src="./assets/badge-blog-light.svg" height="34"></picture></a>&nbsp;&nbsp;<a href="mailto:liwanlin0525@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-email-dark.svg"><img alt="Email Contact Me" src="./assets/badge-email-light.svg" height="34"></picture></a>
+</p>
 
 </div>
 
 ## Featured Project
 
-### [LLM-Eval-Lab](https://github.com/IMaLLinn/LLM-Eval-Lab)
-
-Reproducible LLM and agent evaluation framework for model selection, version regression, grading reliability, and inference cost.
-
-- **Dual-model baseline and release gates:** 480 trials across 80 frozen tasks (technical support, code assistance, domain knowledge) with cluster bootstrap CIs, exact McNemar tests, P95 latency, and cost gates.
-- **Judge calibration and stress testing:** 30 human golden labels (`κ = 0.9333`), cross-family dual-judge checks, and 146 perturbation runs covering paraphrase, pushback, and few-shot bias.
-- **Dataset audit and sandbox execution:** 130/130 code reference solutions verified in a Bubblewrap sandbox, contamination checks on 30 GSM8K anchors, and 23 offline contract unit tests.
-- **Multi-turn agent evaluation:** τ²-bench 1.0.1 Retail benchmark with 5 offline scorer canaries and independent tool/schema replay diagnostics.
+<p align="center">
+  <a href="https://github.com/IMaLLinn/LLM-Eval-Lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-llm-eval-lab-dark.svg"><img alt="LLM-Eval-Lab" src="./assets/project-llm-eval-lab-light.svg" width="98.5%"></picture></a>
+</p>
 
 ## Open Source Contributions
 
